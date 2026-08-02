@@ -1,1 +1,2 @@
 # odin-recipes
+Welcome to my Odin Recipes project! It is a recipes website. By the end of this project I will demonstrate my skills in HTML: HTML boilerplate, paragraphs, headings, lists, links, images, and commit messages.  
