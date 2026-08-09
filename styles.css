@@ -1,0 +1,29 @@
+.main_page {
+    width: 500px;
+    margin: 0 auto;
+    background-color: #eee;
+    padding: 50px;
+    font-family: Garamond, serif;
+}
+
+.center-align {
+    text-align: center;
+}
+
+h1.center-align {
+    color: rgba(152, 108, 25, 0.668);
+    font-size: 42px;
+}
+
+.bg_color {
+    background-color: dimgray;
+}
+
+.black_font {
+    color: black;
+}
+
+.pizza {
+    width: 600px;
+    margin: 0 auto;
+}
