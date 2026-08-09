@@ -1,4 +1,4 @@
-.main_page {
+.main_page, .pizza {
     width: 500px;
     margin: 0 auto;
     background-color: #eee;
@@ -23,7 +23,3 @@ h1.center-align {
     color: black;
 }
 
-.pizza {
-    width: 600px;
-    margin: 0 auto;
-}
